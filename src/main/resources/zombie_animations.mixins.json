@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.zombieanimations.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"HumanoidModelMixin",
+		"LivingEntityRenderStateMixin",
+		"LivingEntityRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

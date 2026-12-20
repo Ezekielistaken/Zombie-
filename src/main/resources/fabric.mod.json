@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "zombie_animations",
+	"version": "${version}",
+	"name": "Zombie Animations",
+	"description": "Every player walks around with zombie arms held straight out in front. Get hurt and your arms shoot up into the sky.",
+	"authors": [
+		"You"
+	],
+	"license": "MIT",
+	"icon": "assets/zombie_animations/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.zombieanimations.ZombieAnimationsClient"
+		]
+	},
+	"mixins": [
+		"zombie_animations.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	}
+}
